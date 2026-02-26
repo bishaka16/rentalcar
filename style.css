@@ -1,0 +1,190 @@
+/* Reset & base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fdd835;
+    /* Yellow color */
+    padding: 10px 20px;
+    flex-wrap: wrap;
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    width: 50px;
+    margin-right: 10px;
+}
+
+header nav {
+    margin-top: 10px;
+}
+
+header nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: #eee;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Cars Section */
+#cars {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.car-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.car-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 300px;
+    border-radius: 8px;
+    flex: 1 1 250px;
+    /* makes cards shrink on smaller screens */
+}
+
+.car-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.car-card h3 {
+    margin: 10px 0 5px;
+}
+
+.car-card p {
+    margin: 5px 0;
+}
+
+.car-card .price {
+    font-weight: bold;
+    color: #fdd835;
+}
+
+.car-card button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: #fdd835;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.car-card button:hover {
+    background: #fbc02d;
+}
+
+/* About & Contact */
+section {
+    padding: 50px 20px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    padding: 10px 20px;
+    background: #fdd835;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+}
+
+/* ===== Responsive Design ===== */
+
+/* Tablets (max-width: 768px) */
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    header nav {
+        margin-top: 10px;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .car-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .car-card {
+        width: 90%;
+    }
+}
+
+/* Mobile (max-width: 480px) */
+@media screen and (max-width: 480px) {
+    header nav a {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+
+    section {
+        padding: 30px 15px;
+    }
+
+    form input,
+    form textarea,
+    form button {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .car-card button {
+        width: 100%;
+    }
+}
